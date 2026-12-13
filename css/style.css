@@ -204,3 +204,29 @@ main {
   background-color: #ccfbf1;
   border-radius: 10px;
 }
+
+.layout {
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 3;
+  flex-basis: 0;
+  margin-right: 20px;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+
+.big-number {
+  font-size: 20pt;
+  font-weight: bold;
+  color: #0f766e;
+}
