@@ -122,3 +122,31 @@ main {
   border: 1px solid #e5e7eb;
   border-radius: 10px;
 }
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  padding: 50px 40px;
+  margin-bottom: 20px;
+  color: #ffffff;
+  background-color: #0f766e;
+  border-radius: 10px;
+}
+
+.hero h1 {
+  font-size: 28pt;
+  color: #ffffff;
+}
+
+.hero p {
+  max-width: 620px;
+}
+
+.hero-buttons {
+  display: flex;
+  margin-top: 15px;
+}
+
+.hero-buttons .btn {
+  margin-right: 12px;
+}
