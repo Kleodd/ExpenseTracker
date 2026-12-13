@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 12pt;
+  color: #1f2937;
+  background-color: #f3f4f6;
+}
+
+a {
+  color: #0f766e;
+}
+
+h1, h2, h3 {
+  color: #134e4a;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 8px;
+}
