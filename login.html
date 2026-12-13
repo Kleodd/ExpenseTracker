@@ -21,6 +21,30 @@
     </nav>
   </header>
 
+   <main class="auth-page">
+    <section class="auth-box">
+      <h1>Kyçu</h1>
+      <p class="auth-intro">Mirë se u ktheve! Shëno të dhënat për të vazhduar.</p>
+      <form class="form">
+        <div class="form-group">
+          <label for="loginEmail">Email</label>
+          <input type="email" id="loginEmail" placeholder="emri@shembull.com">
+        </div>
+        <div class="form-group">
+          <label for="loginPassword">Fjalëkalimi</label>
+          <div class="password-field">
+            <input type="password" id="loginPassword" placeholder="Fjalëkalimi">
+            <button type="button" class="toggle-password" id="showLoginPassword">Shfaq</button>
+          </div>
+        </div>
+        <label class="checkbox"><input type="checkbox" id="remember"> Më mbaj mend</label>
+        <p class="form-message" id="loginMessage"></p>
+        <input type="submit" class="btn btn-full" id="loginSubmit" value="Kyçu">
+      </form>
+      <p class="auth-switch">Nuk ke llogari? <a href="register.html">Regjistrohu</a></p>
+    </section>
+  </main>
+
   <footer class="site-footer">
     <p>&copy; 2026 Expense Tracker. Projekt për lëndën Dizajni dhe Zhvillimi i Ueb'it, UBT.</p>
     <ul class="footer-links">
