@@ -11,3 +11,19 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   });
 });
+
+
+function setupPasswordToggle(buttonId, inputId) {
+  const button = document.getElementById(buttonId);
+  const input = document.getElementById(inputId);
+
+  button.addEventListener("click", function () {
+    if (input.type === "password") {
+      input.type = "text";
+      button.innerHTML = "Fshih";
+    } else {
+      input.type = "password";
+      button.innerHTML = "Shfaq";
+    }
+  });
+}
