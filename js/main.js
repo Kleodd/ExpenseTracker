@@ -27,3 +27,12 @@ function setupPasswordToggle(buttonId, inputId) {
     }
   });
 }
+
+function showMessage(element, text, isSuccess) {
+  element.innerHTML = text;
+  if (isSuccess) {
+    element.className = "form-message success";
+  } else {
+    element.className = "form-message";
+  }
+}
