@@ -230,3 +230,318 @@ main {
   font-weight: bold;
   color: #0f766e;
 }
+
+
+/* ===== Formularet ===== */
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-row {
+  display: flex;
+}
+
+.form-row .form-group:first-child {
+  margin-right: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  flex-basis: 0;
+  margin-bottom: 15px;
+}
+
+label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+  padding: 10px;
+  font-family: inherit;
+  font-size: 12pt;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid #0f766e;
+}
+
+.choice-list {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.choice-list label,
+.checkbox {
+  display: flex;
+  align-items: center;
+  margin-right: 20px;
+  font-weight: normal;
+}
+
+.checkbox {
+  margin-bottom: 15px;
+}
+
+.choice-list input,
+.checkbox input {
+  margin-right: 6px;
+}
+
+.password-field {
+  display: flex;
+}
+
+.password-field input {
+  flex-grow: 1;
+  margin-right: 8px;
+}
+
+.toggle-password {
+  padding: 0 14px;
+  font-family: inherit;
+  color: #0f766e;
+  background-color: #ccfbf1;
+  border: none;
+  border-radius: 10px;
+}
+
+.form-message {
+  min-height: 20px;
+  color: #b91c1c;
+}
+
+.form-message.success {
+  color: #15803d;
+}
+
+/* ===== Login / Register ===== */
+.auth-page {
+  align-items: center;
+}
+
+.auth-box {
+  width: 90%;
+  max-width: 420px;
+  padding: 30px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+.auth-intro {
+  margin-bottom: 20px;
+  color: #6b7280;
+}
+
+.auth-switch {
+  margin-top: 15px;
+  text-align: center;
+}
+
+/* ===== Tabela ===== */
+.expense-table {
+  width: 100%;
+}
+
+.expense-table th,
+.expense-table td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.expense-table th {
+  background-color: #ccfbf1;
+}
+
+/* ===== Raportet ===== */
+.stats {
+  display: flex;
+  justify-content: space-between;
+}
+
+.stat {
+  flex-basis: 27%;
+  padding: 15px;
+  background-color: #ccfbf1;
+  border-radius: 10px;
+}
+
+.category-bars {
+  list-style: none;
+}
+
+.category-bars li {
+  margin-bottom: 12px;
+}
+
+.bar-label {
+  display: flex;
+  justify-content: space-between;
+}
+
+.bar {
+  height: 14px;
+  background-color: #e5e7eb;
+  border-radius: 10px;
+}
+
+.bar-fill {
+  height: 14px;
+  background-color: #0f766e;
+  border-radius: 10px;
+}
+
+/* ===== footeri ===== */
+.site-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 20px 40px;
+  color: #ffffff;
+  background-color: #134e4a;
+}
+
+.footer-links {
+  display: flex;
+  list-style: none;
+}
+
+.footer-links a {
+  margin-left: 15px;
+  color: #5eead4;
+}
+
+/* ===== Tablet ===== */
+@media (max-width: 900px) {
+  .layout {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .content {
+    margin-right: 0;
+  }
+
+  .sidebar {
+    flex-direction: row;
+  }
+
+  .sidebar .panel {
+    flex-grow: 1;
+    flex-basis: 0;
+  }
+
+  .sidebar .panel:first-child {
+    margin-right: 20px;
+  }
+
+  .card {
+    flex-basis: 100%;
+  }
+
+  .hero h1 {
+    font-size: 22pt;
+  }
+}
+
+/* ===== telefoni ===== */
+@media (max-width: 600px) {
+  .site-header {
+    padding: 15px 20px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .main-nav {
+    display: none;
+    width: 100%;
+  }
+
+  .main-nav.open {
+    display: block;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    margin-top: 10px;
+  }
+
+  .main-nav a {
+    margin-left: 0;
+  }
+
+  .hero {
+    padding: 30px 20px;
+  }
+
+  .hero h1 {
+    font-size: 18pt;
+  }
+
+  .hero-buttons,
+  .form-row,
+  .stats,
+  .sidebar {
+    flex-direction: column;
+  }
+
+  .hero-buttons .btn {
+    margin-right: 0;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+
+  .form-row .form-group:first-child,
+  .sidebar .panel:first-child {
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+
+  .stat {
+    margin-bottom: 10px;
+  }
+
+  .slider-row img {
+    width: 70%;
+    margin: 0 8px;
+  }
+
+  .slider-btn {
+    width: 34px;
+    height: 34px;
+  }
+
+  .expense-table {
+    font-size: 8pt;
+  }
+
+  .expense-table th,
+  .expense-table td {
+    padding: 3px;
+  }
+
+  .btn-small {
+    padding: 2px 6px;
+    font-size: 8pt;
+  }
+
+  .site-footer {
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+  }
+}
