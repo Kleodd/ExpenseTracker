@@ -20,3 +20,47 @@
       </ul>
     </nav>
   </header>
+
+  <main class="layout">
+    <div class="content">
+      <section class="panel">
+        <h1>Raporti i shpenzimeve</h1>
+        <div class="stats">
+          <article class="stat">
+            <h3>Totali</h3>
+            <p class="big-number" id="reportTotal">0 €</p>
+          </article>
+          <article class="stat">
+            <h3>Buxheti</h3>
+            <p class="big-number" id="reportBudget">0 €</p>
+          </article>
+          <article class="stat">
+            <h3>Mbetja</h3>
+            <p class="big-number" id="reportLeft">0 €</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Sipas kategorive</h2>
+        <ul class="category-bars" id="categoryBars"></ul>
+      </section>
+    </div>
+
+    <aside class="sidebar">
+      <article class="panel">
+        <h3>Buxheti mujor</h3>
+        <form class="form">
+          <div class="form-group">
+            <label for="budget">Shuma (€)</label>
+            <input type="text" id="budget" placeholder="p.sh. 500">
+          </div>
+          <input type="submit" class="btn" id="budgetSubmit" value="Ruaj buxhetin">
+        </form>
+      </article>
+      <article class="panel">
+        <h3>Kategoria më e madhe</h3>
+        <p id="topCategory">Nuk ka të dhëna ende.</p>
+      </article>
+    </aside>
+  </main>
