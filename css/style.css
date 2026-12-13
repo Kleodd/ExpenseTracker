@@ -190,3 +190,17 @@ main {
 .slide-number {
   font-weight: bold;
 }
+
+.card-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.card {
+  flex-basis: 27%;
+  padding: 20px;
+  margin-bottom: 15px;
+  background-color: #ccfbf1;
+  border-radius: 10px;
+}
