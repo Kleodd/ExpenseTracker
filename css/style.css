@@ -150,3 +150,43 @@ main {
 .hero-buttons .btn {
   margin-right: 12px;
 }
+
+.slider {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.slider-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.slider-row img {
+  width: 80%;
+  max-width: 800px;
+  margin: 0 15px;
+  border-radius: 10px;
+}
+
+.slider-btn {
+  width: 44px;
+  height: 44px;
+  font-size: 14pt;
+  color: #ffffff;
+  background-color: #134e4a;
+  border: none;
+  border-radius: 100%;
+}
+
+.slider p {
+  margin-top: 10px;
+  color: #6b7280;
+}
+
+.slide-number {
+  font-weight: bold;
+}
