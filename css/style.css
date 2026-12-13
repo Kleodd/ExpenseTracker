@@ -25,3 +25,49 @@ h1, h2, h3 {
 p {
   margin-bottom: 8px;
 }
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 15px 40px;
+  background-color: #134e4a;
+}
+
+.logo {
+  font-size: 18pt;
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #5eead4;
+}
+
+.main-nav ul {
+  display: flex;
+  list-style: none;
+}
+
+.main-nav a {
+  display: block;
+  padding: 8px 14px;
+  margin-left: 6px;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 10px;
+}
+
+.main-nav a.active {
+  background-color: #0f766e;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 20pt;
+  color: #ffffff;
+  background-color: #134e4a;
+  border: none;
+}
