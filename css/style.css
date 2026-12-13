@@ -71,3 +71,37 @@ p {
   background-color: #134e4a;
   border: none;
 }
+
+.btn {
+  display: inline-block;
+  padding: 10px 22px;
+  font-family: inherit;
+  font-size: 12pt;
+  color: #ffffff;
+  background-color: #0f766e;
+  border: 2px solid #0f766e;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+.btn-light {
+  color: #134e4a;
+  background-color: #ffffff;
+  border-color: #ffffff;
+}
+
+.btn-outline {
+  background-color: #0f766e;
+  border-color: #ffffff;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.btn-small {
+  padding: 4px 10px;
+  font-size: 10pt;
+  background-color: #b91c1c;
+  border-color: #b91c1c;
+}
