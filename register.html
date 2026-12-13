@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regjistrohu | Expense Tracker</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">Expense<span>Tracker</span></a>
+    <button type="button" class="menu-toggle" id="menuToggle">&#9776;</button>
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="shpenzimet.html">Shpenzimet</a></li>
+        <li><a href="raportet.html">Raportet</a></li>
+        <li><a href="login.html">Kyçu</a></li>
+        <li><a href="register.html" class="active">Regjistrohu</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="auth-page">
+    <section class="auth-box">
+      <h1>Krijo llogari</h1>
+      <p class="auth-intro">Regjistrohu për të filluar të ndjekësh shpenzimet e tua.</p>
+      <form class="form">
+        <div class="form-group">
+          <label for="fullName">Emri dhe mbiemri</label>
+          <input type="text" id="fullName" placeholder="Emri Mbiemri">
+        </div>
+        <div class="form-group">
+          <label for="regEmail">Email</label>
+          <input type="email" id="regEmail" placeholder="emri@shembull.com">
+        </div>
+        <div class="form-group">
+          <label for="regPassword">Fjalëkalimi</label>
+          <div class="password-field">
+            <input type="password" id="regPassword" placeholder="Të paktën 8 karaktere">
+            <button type="button" class="toggle-password" id="showRegPassword">Shfaq</button>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="confirmPassword">Konfirmo fjalëkalimin</label>
+          <div class="password-field">
+            <input type="password" id="confirmPassword" placeholder="Përsërit fjalëkalimin">
+            <button type="button" class="toggle-password" id="showConfirmPassword">Shfaq</button>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="currency">Valuta</label>
+          <select id="currency">
+            <option value="">-- Zgjidh --</option>
+            <option value="EUR">Euro (€)</option>
+            <option value="USD">Dollar ($)</option>
+            <option value="ALL">Lek (L)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Gjinia</label>
+          <div class="choice-list">
+            <label><input type="radio" name="gender" value="M"> Mashkull</label>
+            <label><input type="radio" name="gender" value="F"> Femër</label>
+          </div>
+        </div>
+        <label class="checkbox"><input type="checkbox" id="terms"> Pajtohem me kushtet e përdorimit</label>
+        <p class="form-message" id="registerMessage"></p>
+        <input type="submit" class="btn btn-full" id="registerSubmit" value="Regjistrohu">
+      </form>
+      <p class="auth-switch">Ke llogari? <a href="login.html">Kyçu</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Expense Tracker. Projekt për lëndën Dizajni dhe Zhvillimi i Ueb'it, UBT.</p>
+    <ul class="footer-links">
+      <li><a href="index.html">Ballina</a></li>
+      <li><a href="shpenzimet.html">Shpenzimet</a></li>
+      <li><a href="raportet.html">Raportet</a></li>
+    </ul>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
