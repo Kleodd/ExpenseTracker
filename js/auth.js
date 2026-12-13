@@ -58,3 +58,42 @@ const validateRegister = (ngjarja) => {
   showMessage(message, "Regjistrimi u krye me sukses, " + fullName.value.trim() + "!", true);
   return true; 
 };
+
+const validateLogin = (ngjarja) => {
+  ngjarja.preventDefault();
+
+  const message = document.getElementById("loginMessage");
+  const email = document.getElementById("loginEmail");
+  const password = document.getElementById("loginPassword");
+
+  if (!emailValid(email.value)) {
+    showMessage(message, "Ju lutem shkruani një email valid.");
+    email.focus();
+    return false;
+  }
+
+  if (password.value === "") {
+    showMessage(message, "Ju lutem shkruani fjalëkalimin.");
+    password.focus();
+    return false;
+  }
+
+  showMessage(message, "Të dhënat janë në rregull. Mirë se erdhe!", true);
+  return true; // në Fazën 2 kontrolli i llogarisë bëhet në server
+};
+
+document.addEventListener("DOMContentLoaded", function () {
+  const registerBtn = document.getElementById("registerSubmit");
+  const loginBtn = document.getElementById("loginSubmit");
+
+  if (registerBtn !== null) {
+    registerBtn.addEventListener("click", validateRegister);
+    setupPasswordToggle("showRegPassword", "regPassword");
+    setupPasswordToggle("showConfirmPassword", "confirmPassword");
+  }
+
+  if (loginBtn !== null) {
+    loginBtn.addEventListener("click", validateLogin);
+    setupPasswordToggle("showLoginPassword", "loginPassword");
+  }
+});
